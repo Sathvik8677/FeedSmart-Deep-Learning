@@ -1,0 +1,5 @@
+date,business_id,business_type,food_item,customers,prepared_qty,sold_qty,leftover_qty
+2026-11-04,MY_BUSINESS,Restaurant,Biryani,180,100,75,25
+2026-11-04,MY_BUSINESS,Restaurant,Fried Rice,180,60,50,10
+2026-11-04,MY_BUSINESS,Restaurant,Meals,180,80,65,15
+2026-11-04,MY_BUSINESS,Restaurant,Chapati,180,100,90,10

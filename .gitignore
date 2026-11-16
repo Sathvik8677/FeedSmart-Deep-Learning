@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Local environment and editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated model files and training outputs
+models/
+outputs/
+
+# Local business records may contain private operational information
+data/business_records.csv
