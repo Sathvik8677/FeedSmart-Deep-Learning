@@ -12,11 +12,19 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from src.data_utils import load_operations
 
-ROOT=Path(__file__).resolve().parents[1]
-DATA=ROOT/"data/FeedSmart_AI_150_Demo_Records.csv"
-MODELS=ROOT/"models"; OUT=ROOT/"outputs"
-MODELS.mkdir(exist_ok=True); OUT.mkdir(exist_ok=True)
-df=load_operations(DATA)
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/FeedSmart_AI_150_Demo_Records.csv"
+MODELS = ROOT / "models"
+OUT = ROOT / "outputs"
+MODELS.mkdir(exist_ok=True)
+OUT.mkdir(exist_ok=True)
+
+# Set seeds for reproducibility
+np.random.seed(42)
+tf.random.set_seed(42)
+tf.keras.utils.set_random_seed(42)
+
+df = load_operations(DATA)
 
 # Explicitly encode food identity so the network can learn food-specific patterns.
 food_categories=sorted(df["food_item"].astype(str).unique())
